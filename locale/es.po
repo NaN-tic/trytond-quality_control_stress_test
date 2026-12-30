@@ -177,3 +177,19 @@ msgstr "Prueba de estres"
 msgctxt "view:quality.test:"
 msgid "Stress Test"
 msgstr "Prueba de estres"
+
+msgctxt "model:quality.stress_environment,string:"
+msgid "Quality Stress Environment"
+msgstr "Entorno de estrés"
+
+msgctxt "model:quality.stress_test,string:"
+msgid "Quality Stress Test"
+msgstr "Prueba de estrés"
+
+msgctxt "view:quality.stress_test:"
+msgid "End Time"
+msgstr "Hora de finalización"
+
+msgctxt "view:quality.stress_test:"
+msgid "Start Time"
+msgstr "Hora de inicio"
